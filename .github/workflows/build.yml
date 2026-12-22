@@ -9,7 +9,12 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: sh gradlew assembleDebug --stacktrace
+      - name: Read Gradle version
+        run: echo "GV=$(sed -nE 's/.*gradle-([0-9.]+)-(bin|all)\.zip.*/\1/p' gradle/wrapper/gradle-wrapper.properties)" >> $GITHUB_ENV
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: ${{ env.GV }}
+      - run: gradle assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: apk
