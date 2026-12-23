@@ -70,7 +70,7 @@ final class SpawnSelectionGui implements ServerGuiManager.Screen {
         title.setBackgroundColor(Color.TRANSPARENT);
         title.setShadowLayer(3f, 1f, 2f, Color.BLACK);
         stage.place(title, 650, 320, 522, 148, 52);
-        ImageView logo = image(R.drawable.lr46_logotype, "LIVE RUSSIA");
+        ImageView logo = image(R.drawable.lr46_logotype, "NEXORA RP");
         stage.place(logo, 827, 612, 168, 81, 0);
         apply = image(R.drawable.lr46_apply, "Выбрать место спавна");
         applyLabel = label("Выбрать", 25, false);

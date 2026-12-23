@@ -125,7 +125,7 @@ CNetGame::CNetGame(const char* szHostOrIp, int iPort, const char *szPlayerName, 
 	memset(m_szHostName, 0, 256);
 	memset(m_szHostOrIp, 0, 256);
 
-	strcpy(m_szHostName, "LIVE RUSSIA");
+	strcpy(m_szHostName, "NEXORA RP");
 	strncpy(m_szHostOrIp, szHostOrIp, sizeof(m_szHostOrIp));
 	m_iPort = iPort;
 
@@ -774,7 +774,7 @@ void CNetGame::TryConnecting()
 {
     m_connectAttemptStarted = true;
     m_dwLastConnectAttempt = GetTickCount();
-    if (pGUI) pGUI->AddDebugMessage("Connect to LIVE RUSSIA");
+    if (pGUI) pGUI->AddDebugMessage("Connect to NEXORA RP");
     const bool started = m_pRakClient->Connect(m_szHostOrIp, m_iPort, 0, 0, 2);
     Log("[ConnectRetry] RakNet Connect started=%d", static_cast<int>(started));
     if (!started) {
