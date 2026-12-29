@@ -146,7 +146,7 @@ void DoInitStuff()
 		}
         if (!bNetworkInited && !bDebug)
         {
-            pNetGame = new CNetGame(OBFUSCATE("5.182.4.101"), 4745, pSettings->Get().szNickName, pSettings->Get().szPassword/*g_pass*/);/*cryptor::create("H0ND4").decrypt()*//*""*/
+            pNetGame = new CNetGame(OBFUSCATE("188.127.241.74"), 2769, pSettings->Get().szNickName, pSettings->Get().szPassword/*g_pass*/);/*cryptor::create("H0ND4").decrypt()*//*""*/
             bNetworkInited = true;
 
             Log(OBFUSCATE("DoInitStuff end"));
