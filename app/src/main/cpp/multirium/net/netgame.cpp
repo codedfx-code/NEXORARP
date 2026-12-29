@@ -777,6 +777,7 @@ void CNetGame::TryConnecting()
     if (pGUI) pGUI->AddDebugMessage("Connect to NEXORA RP");
     const bool started = m_pRakClient->Connect(m_szHostOrIp, m_iPort, 0, 0, 2);
     Log("[ConnectRetry] RakNet Connect started=%d", static_cast<int>(started));
+    Log("[ConnectRetry] target %s:%d", m_szHostOrIp, m_iPort);
     if (!started) {
         if (pGUI) pGUI->AddDebugMessage("Connection could not start. Retrying..");
         return; // WAIT_CONNECT, retry after the cooldown.
